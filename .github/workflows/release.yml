@@ -60,7 +60,7 @@ jobs:
               echo
               echo "**Full Changelog**: https://github.com/$GITHUB_REPOSITORY/compare/$PREV_TAG...$VERSION"
               echo
-              echo "**npm diff**: https://npmfs.com/compare/$PKG_NAME/$PREV_TAG/$VERSION/"
+              echo "**NPM Diff**: [$PREV_TAG...$VERSION](https://npmfs.com/compare/$PKG_NAME/$PREV_TAG/$VERSION/)"
             } >> release-notes.md
           fi
 
